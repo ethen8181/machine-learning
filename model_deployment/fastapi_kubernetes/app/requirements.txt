@@ -1,4 +1,4 @@
 fastapi
 uvicorn
 numpy==1.22.0
-lightgbm==2.2.3
+lightgbm==4.7.0
